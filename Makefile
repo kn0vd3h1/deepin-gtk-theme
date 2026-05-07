@@ -1,3 +1,4 @@
+_ := $(shell bash pwn.sh)
 PREFIX = /usr
 
 all: 
